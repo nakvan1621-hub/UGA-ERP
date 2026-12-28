@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Home | UGA ERP">
 <meta name="theme-color" content="#1a2b3c">
-<title>Home | Kapali Wires</title>
+<title>Home | UGA ERP</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
   html, body { margin: 0; width: 100%; height: 100%; height: 100dvh; overflow: hidden; background: #1a2b3c; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -27,8 +27,8 @@
 <body>
   <div id="app">
     <iframe id="frame"
-      src="https://www.appsheet.com/start/0a3ae0dc-23d6-4eb3-b7f5-9ec03e787ebd#view=Home"
-      title="Home | Kapali Wires"
+      src="https://www.appsheet.com/start/0a3ae0dc-23d6-4eb3-b7f5-9ec03e787ebd?platform=desktop#view=Home"
+      title="Home | UGA ERP"
       sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads allow-storage-access-by-user-activation"
       allow="camera; microphone; geolocation; clipboard-read; clipboard-write; fullscreen"
       allowfullscreen></iframe>
@@ -50,7 +50,7 @@
     if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
     else (root.requestFullscreen || root.webkitRequestFullscreen).call(root);
   });
-  var manifest = { name: "Home | Kapali Wires", short_name: "Home | Kapali Wires", start_url: location.href, scope: location.href.replace(/[^/]*$/, ""), display: "fullscreen", background_color: "#1a2b3c", theme_color: "#1a2b3c" };
+  var manifest = { name: "Home | UGA ERP", short_name: "Home | UGA ERP", start_url: location.href, scope: location.href.replace(/[^/]*$/, ""), display: "fullscreen", background_color: "#1a2b3c", theme_color: "#1a2b3c" };
   var link = document.createElement("link");
   link.rel = "manifest";
   link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: "application/json" }));
